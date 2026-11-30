@@ -1,0 +1,20 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Dataset (اگر نمی‌خواهید فایل داده را روی گیت بگذارید، خط زیر را نگه دارید)
+# data/*.csv
