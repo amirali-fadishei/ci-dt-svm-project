@@ -1,0 +1,4 @@
+Window_Alignment,Compared_Records,Mean_Absolute_Error,Root_Mean_Squared_Error,Maximum_Absolute_Error,Match_Percentage_Within_1e-8
+Trailing: 24 previous records plus current record,10105,5.990092340938784e-13,1.3589709443504436e-12,4.616751425601251e-12,100.0
+Forward: current record plus 24 future records,10105,0.3714452099113201,0.9159464859017311,8.003846153846922,38.65413161801089
+"Centered: 12 previous, current, and 12 future records",10105,0.2822837133178482,0.6973909999874117,7.123076923073078,41.13805047006432

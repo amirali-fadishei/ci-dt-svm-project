@@ -1,0 +1,3 @@
+Protocol,Training_Majority_Class,Training_Majority_Class_Name,Training_Majority_Count,Validation_Records,Accuracy,Macro_F1_All_Four_Classes,MAE_Count,Validation_Classes_Present,Validation_Classes_Absent
+Temporal,0,Empty,4470,2026,0.9906219151036525,0.24882221671212498,0.02813425468904245,"0, 3","1, 2"
+Random Diagnostic,0,Empty,4858,2026,0.799111549851925,0.22208504801097392,0.40819348469891414,"0, 1, 2, 3",

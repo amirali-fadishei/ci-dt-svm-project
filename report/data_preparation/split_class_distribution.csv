@@ -1,0 +1,21 @@
+Protocol,Split,Occupancy_Class,Class_Name,Count,Percentage_Within_Split
+Temporal,Train,0,Empty,4470,73.55603093631726
+Temporal,Train,1,One Person,459,7.553068948494322
+Temporal,Train,2,Two Persons,655,10.778344577916736
+Temporal,Train,3,Three Persons,493,8.11255553727168
+Temporal,Validation,0,Empty,2007,99.06219151036525
+Temporal,Validation,1,One Person,0,0.0
+Temporal,Validation,2,Two Persons,0,0.0
+Temporal,Validation,3,Three Persons,19,0.9378084896347483
+Temporal,Test,0,Empty,1751,86.426456071076
+Temporal,Test,1,One Person,0,0.0
+Temporal,Test,2,Two Persons,93,4.590325765054295
+Temporal,Test,3,Three Persons,182,8.983218163869694
+Random Diagnostic,Train,0,Empty,4858,79.94076024354122
+Random Diagnostic,Train,1,One Person,344,5.660687839394439
+Random Diagnostic,Train,2,Two Persons,491,8.079644561461247
+Random Diagnostic,Train,3,Three Persons,384,6.318907355603094
+Random Diagnostic,Validation,0,Empty,1619,79.9111549851925
+Random Diagnostic,Validation,1,One Person,115,5.676209279368213
+Random Diagnostic,Validation,2,Two Persons,164,8.094768015794669
+Random Diagnostic,Validation,3,Three Persons,128,6.317867719644619
