@@ -1,7 +1,0 @@
-Metric,Value
-S6 activation rate in all records,0.09013722973640044
-S7 activation rate in all records,0.07957350182643894
-PIR any-active rate in all records,0.11827426201994273
-PIR both-active rate in all records,0.051436469542896636
-Occupied records with both PIR sensors off,727.0
-Empty records with at least one PIR active,24.0

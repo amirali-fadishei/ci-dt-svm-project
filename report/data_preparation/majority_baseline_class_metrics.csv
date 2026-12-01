@@ -1,9 +1,0 @@
-Protocol,Occupancy_Class,Class_Name,Support,Predicted_Count,Precision,Recall,F1
-Temporal,0,Empty,2007,2026,0.9906219151036525,1.0,0.9952888668484999
-Temporal,1,One Person,0,0,,,
-Temporal,2,Two Persons,0,0,,,
-Temporal,3,Three Persons,19,0,,0.0,0.0
-Random Diagnostic,0,Empty,1619,2026,0.799111549851925,1.0,0.8883401920438958
-Random Diagnostic,1,One Person,115,0,,0.0,0.0
-Random Diagnostic,2,Two Persons,164,0,,0.0,0.0
-Random Diagnostic,3,Three Persons,128,0,,0.0,0.0
